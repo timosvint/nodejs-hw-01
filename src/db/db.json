@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "ee26e853-d5fa-4586-8d30-e425bd388db3",
+    "name": "Gene Cassin",
+    "phone": "795.591.4374 x85975",
+    "email": "Craig11@hotmail.com",
+    "job": "Regional Markets Designer"
+  },
+  {
+    "id": "66fc1229-936b-47d1-a6d3-3a0cd5b83509",
+    "name": "Sean Baumbach",
+    "phone": "(330) 538-2742",
+    "email": "Trenton62@yahoo.com",
+    "job": "Direct Integration Officer"
+  },
+  {
+    "id": "1e547ae4-c8cd-45af-9b71-106a381edb9f",
+    "name": "Miss Ruby Stokes",
+    "phone": "1-309-386-7166",
+    "email": "Geovanny.Block@yahoo.com",
+    "job": "Corporate Paradigm Architect"
+  }
+]
